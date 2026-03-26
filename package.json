@@ -1,0 +1,13 @@
+{
+  "name": "tpcyber-secu-vulnerable-webapp",
+  "version": "1.0.0",
+  "description": "Mini application web volontairement vulnerable pour TP cybersécurité",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "sqlite3": "^5.1.7"
+  }
+}

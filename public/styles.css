@@ -1,0 +1,85 @@
+:root {
+  --bg: #f4f8fb;
+  --card: #ffffff;
+  --text: #10222b;
+  --accent: #0d6e8a;
+  --warning: #9b2c2c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #d9eef5, var(--bg));
+  color: var(--text);
+}
+
+header {
+  background: linear-gradient(120deg, #0d6e8a, #1f9d8f);
+  color: #fff;
+  padding: 1rem 1.5rem;
+}
+
+header h1 {
+  margin: 0 0 0.75rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.5rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+}
+
+main {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  padding: 1.2rem;
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(16, 34, 43, 0.12);
+}
+
+h2, h3 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin: 0.5rem 0;
+}
+
+input, button {
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.warning {
+  color: var(--warning);
+  font-weight: 600;
+}
+
+code {
+  background: #eef5f7;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
